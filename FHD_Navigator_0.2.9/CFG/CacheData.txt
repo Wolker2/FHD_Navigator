@@ -1,0 +1,5 @@
+Bm ~{
+    FHDNavigator ~{
+        RouteFrame=Mods\FHD_MODS\FHD_Navigator\Data\Image\RouteFrame.gi
+    }
+}
